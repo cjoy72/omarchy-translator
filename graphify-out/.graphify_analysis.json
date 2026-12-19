@@ -1,0 +1,215 @@
+{
+  "communities": {
+    "0": [
+      "manifest",
+      "manifest_author",
+      "manifest_description",
+      "manifest_entrypoints",
+      "manifest_entrypoints_barwidget",
+      "manifest_entrypoints_panel",
+      "manifest_id",
+      "manifest_keeploaded",
+      "manifest_kinds",
+      "manifest_name",
+      "manifest_schemaversion",
+      "manifest_version"
+    ],
+    "1": [
+      "translatormodel",
+      "translatormodel_enginebyid",
+      "translatormodel_langbycode",
+      "translatormodel_langdisplay",
+      "translatormodel_monitorfor",
+      "translatormodel_normalizesettings",
+      "translatormodel_safeparse",
+      "translatormodel_shelfanchor",
+      "translatormodel_shelfanchor_clamplocal"
+    ],
+    "2": [
+      "glob",
+      "os",
+      "scripts_cursor_stream",
+      "scripts_cursor_stream_rationale_2",
+      "socket",
+      "time"
+    ],
+    "3": [
+      "manifest_barwidget",
+      "manifest_barwidget_allowmultiple",
+      "manifest_barwidget_category",
+      "manifest_barwidget_defaultsection",
+      "manifest_barwidget_description",
+      "manifest_barwidget_displayname"
+    ],
+    "4": [
+      "json",
+      "scripts_translate_rationale_152",
+      "scripts_translate_rationale_83",
+      "scripts_translate_translate_deepl",
+      "scripts_translate_translate_lingva"
+    ],
+    "5": [
+      "scripts_translate",
+      "scripts_translate_rationale_2",
+      "urllib_error",
+      "urllib_parse",
+      "urllib_request"
+    ],
+    "6": [
+      "argparse",
+      "scripts_translate_main",
+      "sys"
+    ],
+    "7": [
+      "scripts_capture_selection",
+      "scripts_capture_selection_finish",
+      "scripts_capture_selection_sh__entry"
+    ],
+    "8": [
+      "scripts_translate_rationale_123",
+      "scripts_translate_translate_libretranslate"
+    ],
+    "9": [
+      "scripts_translate_rationale_23",
+      "scripts_translate_translate_google"
+    ],
+    "10": [
+      "scripts_translate_rationale_55",
+      "scripts_translate_translate_mymemory"
+    ]
+  },
+  "cohesion": {
+    "0": 0.16666666666666666,
+    "1": 0.25,
+    "2": 0.3333333333333333,
+    "3": 0.3333333333333333,
+    "4": 0.4,
+    "5": 0.4,
+    "6": 0.6666666666666666,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0
+  },
+  "gods": [
+    {
+      "id": "scripts_translate_main",
+      "label": "main()",
+      "degree": 9
+    },
+    {
+      "id": "manifest_barwidget",
+      "label": "barWidget",
+      "degree": 6
+    },
+    {
+      "id": "scripts_translate_translate_mymemory",
+      "label": "translate_mymemory()",
+      "degree": 4
+    },
+    {
+      "id": "scripts_translate_translate_deepl",
+      "label": "translate_deepl()",
+      "degree": 4
+    },
+    {
+      "id": "scripts_translate_translate_lingva",
+      "label": "translate_lingva()",
+      "degree": 4
+    },
+    {
+      "id": "scripts_translate_translate_libretranslate",
+      "label": "translate_libretranslate()",
+      "degree": 4
+    },
+    {
+      "id": "scripts_translate_translate_google",
+      "label": "translate_google()",
+      "degree": 4
+    },
+    {
+      "id": "manifest_entrypoints",
+      "label": "entryPoints",
+      "degree": 3
+    },
+    {
+      "id": "translatormodel_langbycode",
+      "label": "langByCode()",
+      "degree": 2
+    },
+    {
+      "id": "translatormodel_langdisplay",
+      "label": "langDisplay()",
+      "degree": 2
+    }
+  ],
+  "surprises": [
+    {
+      "source": "main()",
+      "target": "translate_mymemory()",
+      "source_files": [
+        "scripts/translate.py",
+        "scripts/translate.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 10 → community 6"
+    },
+    {
+      "source": "translate_mymemory()",
+      "target": "json",
+      "source_files": [
+        "scripts/translate.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 10 → community 4"
+    },
+    {
+      "source": "main()",
+      "target": "translate_deepl()",
+      "source_files": [
+        "scripts/translate.py",
+        "scripts/translate.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 4 → community 6"
+    },
+    {
+      "source": "main()",
+      "target": "translate_google()",
+      "source_files": [
+        "scripts/translate.py",
+        "scripts/translate.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 6 → community 9"
+    },
+    {
+      "source": "main()",
+      "target": "translate_libretranslate()",
+      "source_files": [
+        "scripts/translate.py",
+        "scripts/translate.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 6 → community 8"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `barWidget` connect `Bar Widget Metadata` to `Plugin Manifest`?",
+      "why": "High betweenness centrality (0.049) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `main()` connect `CLI Entry Point` to `DeepL and Lingva Engines`, `Translation Script Core`, `LibreTranslate Engine`, `Google Translate Engine`, `MyMemory Engine`?",
+      "why": "High betweenness centrality (0.031) - this node is a cross-community bridge."
+    }
+  ]
+}

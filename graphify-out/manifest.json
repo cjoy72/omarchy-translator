@@ -1,0 +1,32 @@
+{
+  "TranslatorModel.js": {
+    "mtime": 1797688070.8059573,
+    "seen": 1797690165.6777394,
+    "ast_hash": "1b47f7556b0ab79ebc883995e3b89274",
+    "semantic_hash": "1b47f7556b0ab79ebc883995e3b89274"
+  },
+  "manifest.json": {
+    "mtime": 1797688070.8059573,
+    "seen": 1797690165.6777444,
+    "ast_hash": "1a49c85c8db574f16f61d9ee96e034d3",
+    "semantic_hash": "1a49c85c8db574f16f61d9ee96e034d3"
+  },
+  "scripts/capture-selection.sh": {
+    "mtime": 1797688070.8059573,
+    "seen": 1797690165.6777472,
+    "ast_hash": "d25397d119a807ede5271838e75174a3",
+    "semantic_hash": "d25397d119a807ede5271838e75174a3"
+  },
+  "scripts/cursor-stream": {
+    "mtime": 1797688070.8070002,
+    "seen": 1797690165.677749,
+    "ast_hash": "bc76fed8a22d0c307d44a65133f6da8b",
+    "semantic_hash": "bc76fed8a22d0c307d44a65133f6da8b"
+  },
+  "scripts/translate.py": {
+    "mtime": 1797688070.8070002,
+    "seen": 1797690165.6777506,
+    "ast_hash": "e08d65da544fd0a79e31a8816011ce53",
+    "semantic_hash": "e08d65da544fd0a79e31a8816011ce53"
+  }
+}
